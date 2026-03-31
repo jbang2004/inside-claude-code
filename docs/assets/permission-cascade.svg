@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" fill="none">
+  <defs>
+    <linearGradient id="pB" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4a7fb0"/><stop offset="100%" stop-color="#6ba3d6"/></linearGradient>
+    <linearGradient id="pP" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a60b0"/><stop offset="100%" stop-color="#a78bdb"/></linearGradient>
+    <linearGradient id="pW" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8956c"/><stop offset="100%" stop-color="#e8b98a"/></linearGradient>
+    <linearGradient id="pC" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9ea2"/><stop offset="100%" stop-color="#7ac4c8"/></linearGradient>
+    <linearGradient id="pR" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b06a6a"/><stop offset="100%" stop-color="#d98a8a"/></linearGradient>
+    <marker id="pa" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#4a4a62" opacity="0.7"/></marker>
+  </defs>
+
+  <rect width="960" height="260" rx="14" fill="#0c0c14"/>
+  <rect x="0.5" y="0.5" width="959" height="259" rx="14" fill="none" stroke="#1e1e30" stroke-width="1"/>
+
+  <text x="480" y="34" text-anchor="middle" fill="#8887a0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">PERMISSION SYSTEM — 5-LAYER CASCADE</text>
+
+  <!-- Layer 1 -->
+  <rect x="30" y="60" width="152" height="70" rx="10" fill="#101018" stroke="url(#pB)" stroke-width="1.2"/>
+  <rect x="30" y="60" width="152" height="2" rx="1" fill="url(#pB)" opacity="0.8"/>
+  <text x="106" y="86" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">L1 Validate</text>
+  <text x="106" y="104" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">validateInput()</text>
+  <text x="106" y="118" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Input schema check</text>
+
+  <line x1="182" y1="95" x2="218" y2="95" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#pa)"/>
+
+  <!-- Layer 2 -->
+  <rect x="218" y="60" width="152" height="70" rx="10" fill="#101018" stroke="url(#pP)" stroke-width="1.2"/>
+  <rect x="218" y="60" width="152" height="2" rx="1" fill="url(#pP)" opacity="0.8"/>
+  <text x="294" y="86" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">L2 Tool Perm</text>
+  <text x="294" y="104" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">checkPermissions()</text>
+  <text x="294" y="118" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Per-tool logic</text>
+
+  <line x1="370" y1="95" x2="406" y2="95" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#pa)"/>
+
+  <!-- Layer 3 -->
+  <rect x="406" y="60" width="152" height="70" rx="10" fill="#101018" stroke="url(#pW)" stroke-width="1.2"/>
+  <rect x="406" y="60" width="152" height="2" rx="1" fill="url(#pW)" opacity="0.8"/>
+  <text x="482" y="86" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">L3 Hooks</text>
+  <text x="482" y="104" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">settings.json rules</text>
+  <text x="482" y="118" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Pre-configured allow/deny</text>
+
+  <line x1="558" y1="95" x2="594" y2="95" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#pa)"/>
+
+  <!-- Layer 4 -->
+  <rect x="594" y="60" width="152" height="70" rx="10" fill="#101018" stroke="url(#pC)" stroke-width="1.2"/>
+  <rect x="594" y="60" width="152" height="2" rx="1" fill="url(#pC)" opacity="0.8"/>
+  <text x="670" y="86" text-anchor="middle" fill="#7ac4c8" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">L4 Classifier</text>
+  <text x="670" y="104" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">ML security check</text>
+  <text x="670" y="118" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Bash-only auto-approve</text>
+
+  <line x1="746" y1="95" x2="782" y2="95" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#pa)"/>
+
+  <!-- Layer 5 -->
+  <rect x="782" y="60" width="152" height="70" rx="10" fill="#101018" stroke="url(#pR)" stroke-width="1.2"/>
+  <rect x="782" y="60" width="152" height="2" rx="1" fill="url(#pR)" opacity="0.8"/>
+  <text x="858" y="86" text-anchor="middle" fill="#d98a8a" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">L5 User</text>
+  <text x="858" y="104" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Interactive dialog</text>
+  <text x="858" y="118" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Allow / Deny / Always</text>
+
+  <!-- Short-circuit annotations -->
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8" fill="#4a4a62">
+    <text x="106" y="148" text-anchor="middle">↓ deny if invalid</text>
+    <text x="294" y="148" text-anchor="middle">↓ short-circuit</text>
+    <text x="482" y="148" text-anchor="middle">↓ short-circuit</text>
+    <text x="670" y="148" text-anchor="middle">↓ auto-approve</text>
+    <text x="858" y="148" text-anchor="middle">↓ final decision</text>
+  </g>
+
+  <!-- Permission Modes -->
+  <g font-family="Consolas,Monaco,monospace" font-size="9.5">
+    <text x="480" y="184" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600">Permission Modes</text>
+    <rect x="130" y="198" width="72" height="20" rx="4" fill="rgba(107,163,214,0.06)" stroke="rgba(107,163,214,0.15)" stroke-width="0.6"/>
+    <text x="166" y="212" text-anchor="middle" fill="#4a7fb0">default</text>
+    <rect x="212" y="198" width="56" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="240" y="212" text-anchor="middle" fill="#5a9e7a">auto</text>
+    <rect x="278" y="198" width="56" height="20" rx="4" fill="rgba(167,139,219,0.06)" stroke="rgba(167,139,219,0.15)" stroke-width="0.6"/>
+    <text x="306" y="212" text-anchor="middle" fill="#7a60b0">plan</text>
+    <rect x="344" y="198" width="68" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="378" y="212" text-anchor="middle" fill="#b06a6a">bypass</text>
+    <rect x="422" y="198" width="96" height="20" rx="4" fill="rgba(122,196,200,0.06)" stroke="rgba(122,196,200,0.15)" stroke-width="0.6"/>
+    <text x="470" y="212" text-anchor="middle" fill="#5a9ea2">acceptEdits</text>
+    <rect x="528" y="198" width="64" height="20" rx="4" fill="rgba(212,192,122,0.06)" stroke="rgba(212,192,122,0.15)" stroke-width="0.6"/>
+    <text x="560" y="212" text-anchor="middle" fill="#b0a060">bubble</text>
+    <rect x="602" y="198" width="72" height="20" rx="4" fill="rgba(200,149,108,0.06)" stroke="rgba(200,149,108,0.15)" stroke-width="0.6"/>
+    <text x="638" y="212" text-anchor="middle" fill="#a07850">dontAsk</text>
+  </g>
+
+  <!-- Handlers -->
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9" fill="#5a5972">
+    <text x="480" y="244" text-anchor="middle" font-weight="600" fill="#5a5972" font-size="10">Handlers: </text>
+    <text x="380" y="244" text-anchor="middle" fill="#6ba3d6">interactiveHandler</text>
+    <text x="480" y="244" text-anchor="middle" fill="#5a5972"> · </text>
+    <text x="530" y="244" text-anchor="middle" fill="#a78bdb">coordinatorHandler</text>
+    <text x="630" y="244" text-anchor="middle" fill="#5a5972"> · </text>
+    <text x="680" y="244" text-anchor="middle" fill="#7cc9a0">swarmWorkerHandler</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" fill="none">
+  <defs>
+    <linearGradient id="cW" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8956c"/><stop offset="100%" stop-color="#e8b98a"/></linearGradient>
+    <linearGradient id="cB" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4a7fb0"/><stop offset="100%" stop-color="#6ba3d6"/></linearGradient>
+    <linearGradient id="cG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9e7a"/><stop offset="100%" stop-color="#7cc9a0"/></linearGradient>
+    <linearGradient id="cP" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a60b0"/><stop offset="100%" stop-color="#a78bdb"/></linearGradient>
+    <linearGradient id="cY" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b0a060"/><stop offset="100%" stop-color="#d4c07a"/></linearGradient>
+    <linearGradient id="cR" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b06a6a"/><stop offset="100%" stop-color="#d98a8a"/></linearGradient>
+    <marker id="ca" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#4a4a62" opacity="0.7"/></marker>
+    <marker id="caw" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#c8956c" opacity="0.4"/></marker>
+  </defs>
+
+  <rect width="900" height="340" rx="14" fill="#0c0c14"/>
+  <rect x="0.5" y="0.5" width="899" height="339" rx="14" fill="none" stroke="#1e1e30" stroke-width="1"/>
+
+  <text x="450" y="32" text-anchor="middle" fill="#8887a0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">MULTI-AGENT COORDINATION</text>
+
+  <!-- Coordinator -->
+  <rect x="300" y="48" width="300" height="50" rx="10" fill="#101018" stroke="url(#cW)" stroke-width="1.2"/>
+  <rect x="300" y="48" width="300" height="2" rx="1" fill="url(#cW)" opacity="0.8"/>
+  <text x="450" y="74" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">Coordinator (Main Agent)</text>
+  <text x="450" y="90" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">AgentTool · SendMessage · TaskStop</text>
+
+  <!-- Dispatch arrows -->
+  <path d="M330 98 L110 120" stroke="#c8956c" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.35" marker-end="url(#caw)"/>
+  <path d="M380 98 L290 120" stroke="#c8956c" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.35" marker-end="url(#caw)"/>
+  <path d="M450 98 L450 120" stroke="#c8956c" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.35" marker-end="url(#caw)"/>
+  <path d="M520 98 L610 120" stroke="#c8956c" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.35" marker-end="url(#caw)"/>
+  <path d="M570 98 L790 120" stroke="#c8956c" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.35" marker-end="url(#caw)"/>
+
+  <!-- Agent Type 1: Remote -->
+  <rect x="20" y="120" width="150" height="72" rx="8" fill="#101018" stroke="rgba(217,138,138,0.35)" stroke-width="0.8"/>
+  <rect x="20" y="120" width="150" height="1.5" rx="1" fill="url(#cR)" opacity="0.5"/>
+  <text x="95" y="146" text-anchor="middle" fill="#d98a8a" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Remote</text>
+  <text x="95" y="162" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">CCR Cloud Env</text>
+  <text x="95" y="182" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">isolation: 'remote'</text>
+
+  <!-- Agent Type 2: Sync -->
+  <rect x="190" y="120" width="150" height="72" rx="8" fill="#101018" stroke="rgba(107,163,214,0.35)" stroke-width="0.8"/>
+  <rect x="190" y="120" width="150" height="1.5" rx="1" fill="url(#cB)" opacity="0.5"/>
+  <text x="265" y="146" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Sync Agent</text>
+  <text x="265" y="162" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Inline → immediate return</text>
+  <text x="265" y="182" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">background: false</text>
+
+  <!-- Agent Type 3: Async -->
+  <rect x="360" y="120" width="150" height="72" rx="8" fill="#101018" stroke="rgba(124,201,160,0.35)" stroke-width="0.8"/>
+  <rect x="360" y="120" width="150" height="1.5" rx="1" fill="url(#cG)" opacity="0.5"/>
+  <text x="435" y="146" text-anchor="middle" fill="#7cc9a0" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Async Agent</text>
+  <text x="435" y="162" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Background → notify</text>
+  <text x="435" y="182" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">background: true</text>
+
+  <!-- Agent Type 4: Fork -->
+  <rect x="530" y="120" width="150" height="72" rx="8" fill="#101018" stroke="rgba(167,139,219,0.35)" stroke-width="0.8"/>
+  <rect x="530" y="120" width="150" height="1.5" rx="1" fill="url(#cP)" opacity="0.5"/>
+  <text x="605" y="146" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Fork Agent</text>
+  <text x="605" y="162" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Git worktree isolation</text>
+  <text x="605" y="182" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">isolation: 'worktree'</text>
+
+  <!-- Agent Type 5: Teammate -->
+  <rect x="700" y="120" width="180" height="72" rx="8" fill="#101018" stroke="rgba(212,192,122,0.35)" stroke-width="0.8"/>
+  <rect x="700" y="120" width="180" height="1.5" rx="1" fill="url(#cY)" opacity="0.5"/>
+  <text x="790" y="146" text-anchor="middle" fill="#d4c07a" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Teammate</text>
+  <text x="790" y="162" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Multi-agent team swarm</text>
+  <text x="790" y="182" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">team_name + name</text>
+
+  <!-- Context inheritance box -->
+  <rect x="140" y="220" width="620" height="44" rx="8" fill="rgba(30,30,48,0.5)" stroke="#2a2a3e" stroke-width="0.8"/>
+  <text x="450" y="242" text-anchor="middle" fill="#7a7890" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="500">Context Inheritance: fileReadingLimits · toolPermissionContext · contentReplacementState</text>
+  <text x="450" y="256" text-anchor="middle" fill="#4a4a62" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Recursive query() · Cloned context · Filtered tools · Isolated messages · Independent token tracking</text>
+
+  <!-- Arrows down to context -->
+  <line x1="265" y1="192" x2="265" y2="220" stroke="#4a4a62" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="435" y1="192" x2="435" y2="220" stroke="#4a4a62" stroke-width="0.6" stroke-dasharray="2 2"/>
+  <line x1="605" y1="192" x2="605" y2="220" stroke="#4a4a62" stroke-width="0.6" stroke-dasharray="2 2"/>
+
+  <!-- Result notification -->
+  <rect x="290" y="288" width="320" height="30" rx="6" fill="rgba(200,149,108,0.04)" stroke="rgba(200,149,108,0.2)" stroke-width="0.7"/>
+  <text x="450" y="308" text-anchor="middle" fill="#c8956c" font-family="Consolas,Monaco,monospace" font-size="10">&lt;task-notification&gt; result callback</text>
+  <line x1="450" y1="264" x2="450" y2="288" stroke="rgba(200,149,108,0.25)" stroke-width="0.8" marker-end="url(#caw)"/>
+</svg>

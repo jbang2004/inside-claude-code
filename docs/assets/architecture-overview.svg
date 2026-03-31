@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 780" fill="none">
+  <defs>
+    <linearGradient id="gW" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8956c"/><stop offset="100%" stop-color="#e8b98a"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4a7fb0"/><stop offset="100%" stop-color="#6ba3d6"/></linearGradient>
+    <linearGradient id="gP" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a60b0"/><stop offset="100%" stop-color="#a78bdb"/></linearGradient>
+    <linearGradient id="gG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9e7a"/><stop offset="100%" stop-color="#7cc9a0"/></linearGradient>
+    <linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9ea2"/><stop offset="100%" stop-color="#7ac4c8"/></linearGradient>
+    <linearGradient id="gR" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b06a6a"/><stop offset="100%" stop-color="#d98a8a"/></linearGradient>
+    <linearGradient id="gO" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#d9a06a"/><stop offset="100%" stop-color="#d4c07a"/></linearGradient>
+    <linearGradient id="gY" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b0a060"/><stop offset="100%" stop-color="#d4c07a"/></linearGradient>
+    <marker id="aG" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#4a4a62" opacity="0.7"/></marker>
+    <marker id="aW" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#c8956c" opacity="0.5"/></marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1060" height="780" rx="16" fill="#0c0c14"/>
+  <rect x="0.5" y="0.5" width="1059" height="779" rx="16" fill="none" stroke="#1e1e30" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="530" y="38" text-anchor="middle" fill="#8887a0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2">CLAUDE CODE TS — SYSTEM ARCHITECTURE</text>
+
+  <!-- ===== LAYER 0: ENTRY ===== -->
+  <rect x="330" y="58" width="400" height="48" rx="10" fill="#101018" stroke="url(#gW)" stroke-width="1.2"/>
+  <rect x="330" y="58" width="400" height="2" rx="1" fill="url(#gW)" opacity="0.8"/>
+  <text x="530" y="84" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">CLI Entry · cli.tsx</text>
+  <text x="530" y="99" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9.5">Fast path: --version · daemon · bridge · CCR · templates</text>
+
+  <!-- Arrow 0→1 -->
+  <line x1="530" y1="106" x2="530" y2="130" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 1: ORCHESTRATION ===== -->
+  <rect x="220" y="130" width="620" height="62" rx="12" fill="#101018" stroke="url(#gB)" stroke-width="1.2"/>
+  <rect x="220" y="130" width="620" height="2" rx="1" fill="url(#gB)" opacity="0.8"/>
+  <text x="530" y="158" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="14" font-weight="700">Main Orchestrator · main.tsx</text>
+  <text x="530" y="176" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Commander.js → Auth/Settings Init → Tool/Command Assembly → MCP/Agent → REPL or Headless</text>
+  <text x="822" y="158" text-anchor="end" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="9">4,684 lines</text>
+
+  <!-- Arrows 1→2 branch -->
+  <line x1="420" y1="192" x2="420" y2="222" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+  <line x1="640" y1="192" x2="640" y2="222" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 2: DUAL MODE ===== -->
+  <rect x="280" y="222" width="240" height="50" rx="10" fill="#101018" stroke="url(#gP)" stroke-width="1"/>
+  <rect x="280" y="222" width="240" height="2" rx="1" fill="url(#gP)" opacity="0.6"/>
+  <text x="400" y="248" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="600">REPL / TUI</text>
+  <text x="400" y="264" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">React + Ink Interactive Terminal</text>
+
+  <rect x="540" y="222" width="240" height="50" rx="10" fill="#101018" stroke="url(#gG)" stroke-width="1"/>
+  <rect x="540" y="222" width="240" height="2" rx="1" fill="url(#gG)" opacity="0.6"/>
+  <text x="660" y="248" text-anchor="middle" fill="#7cc9a0" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="600">QueryEngine</text>
+  <text x="660" y="264" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">SDK / Headless Async Generator</text>
+
+  <!-- Merge arrows -->
+  <line x1="400" y1="272" x2="400" y2="290" stroke="#4a4a62" stroke-width="0.8"/>
+  <line x1="660" y1="272" x2="660" y2="290" stroke="#4a4a62" stroke-width="0.8"/>
+  <line x1="400" y1="290" x2="660" y2="290" stroke="#4a4a62" stroke-width="0.8"/>
+  <line x1="530" y1="290" x2="530" y2="312" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 3: QUERY LOOP ===== -->
+  <rect x="220" y="312" width="620" height="62" rx="12" fill="#101018" stroke="url(#gC)" stroke-width="1.2"/>
+  <rect x="220" y="312" width="620" height="2" rx="1" fill="url(#gC)" opacity="0.8"/>
+  <text x="530" y="340" text-anchor="middle" fill="#7ac4c8" font-family="Consolas,Monaco,monospace" font-size="14" font-weight="700">Query Loop · query.ts</text>
+  <text x="530" y="358" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">API Call → Stream Response → Tool Dispatch → Message Normalize → Continue/Terminal FSM</text>
+
+  <!-- Loop indicator -->
+  <path d="M840 343 Q872 343 872 318 Q872 300 854 300" stroke="#7ac4c8" stroke-width="1" fill="none" stroke-dasharray="3 2" opacity="0.35"/>
+  <text x="884" y="326" fill="#5a9ea2" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8" opacity="0.5">loop</text>
+
+  <!-- Arrows 3→4 triple -->
+  <line x1="370" y1="374" x2="370" y2="410" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+  <line x1="530" y1="374" x2="530" y2="410" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+  <line x1="690" y1="374" x2="690" y2="410" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 4: TOOLS / PERMISSIONS / COMMANDS ===== -->
+  <rect x="220" y="410" width="220" height="82" rx="10" fill="#101018" stroke="url(#gW)" stroke-width="1"/>
+  <rect x="220" y="410" width="220" height="2" rx="1" fill="url(#gW)" opacity="0.6"/>
+  <text x="330" y="436" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="600">Tools · 44+</text>
+  <text x="330" y="452" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Built-in + MCP Tools</text>
+  <text x="330" y="465" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Permission Filter · Concurrency Batch</text>
+  <text x="330" y="484" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">Tool.ts · tools.ts</text>
+
+  <rect x="450" y="410" width="160" height="82" rx="10" fill="#101018" stroke="url(#gR)" stroke-width="1"/>
+  <rect x="450" y="410" width="160" height="2" rx="1" fill="url(#gR)" opacity="0.6"/>
+  <text x="530" y="436" text-anchor="middle" fill="#d98a8a" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="600">Permissions</text>
+  <text x="530" y="452" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">5-Layer Cascade</text>
+  <text x="530" y="465" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Hook · ML · Interactive</text>
+  <text x="530" y="484" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">toolPermission/</text>
+
+  <rect x="620" y="410" width="220" height="82" rx="10" fill="#101018" stroke="url(#gP)" stroke-width="1"/>
+  <rect x="620" y="410" width="220" height="2" rx="1" fill="url(#gP)" opacity="0.6"/>
+  <text x="730" y="436" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="600">Commands · 85+</text>
+  <text x="730" y="452" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Built-in + Plugin + Skill + Workflow</text>
+  <text x="730" y="465" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">MCP Commands · Feature Flags</text>
+  <text x="730" y="484" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">commands.ts · skills/</text>
+
+  <!-- Arrow 4→5 -->
+  <line x1="530" y1="492" x2="530" y2="528" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 5: SERVICES ===== -->
+  <rect x="100" y="528" width="860" height="82" rx="12" fill="#101018" stroke="url(#gG)" stroke-width="1.2"/>
+  <rect x="100" y="528" width="860" height="2" rx="1" fill="url(#gG)" opacity="0.8"/>
+  <text x="530" y="554" text-anchor="middle" fill="#7cc9a0" font-family="Consolas,Monaco,monospace" font-size="14" font-weight="700">Service Layer · 23 Subsystems</text>
+
+  <!-- Service pills -->
+  <g font-family="Consolas,Monaco,monospace" font-size="9.5">
+    <rect x="118" y="566" width="60" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="148" y="581" text-anchor="middle" fill="#5a9e7a">API</text>
+    <rect x="186" y="566" width="60" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="216" y="581" text-anchor="middle" fill="#5a9e7a">MCP</text>
+    <rect x="254" y="566" width="56" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="282" y="581" text-anchor="middle" fill="#5a9e7a">LSP</text>
+    <rect x="318" y="566" width="64" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="350" y="581" text-anchor="middle" fill="#5a9e7a">OAuth</text>
+    <rect x="390" y="566" width="80" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="430" y="581" text-anchor="middle" fill="#5a9e7a">Analytics</text>
+    <rect x="478" y="566" width="76" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="516" y="581" text-anchor="middle" fill="#5a9e7a">Compact</text>
+    <rect x="562" y="566" width="68" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="596" y="581" text-anchor="middle" fill="#5a9e7a">Plugin</text>
+    <rect x="638" y="566" width="72" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="674" y="581" text-anchor="middle" fill="#5a9e7a">Memory</text>
+    <rect x="718" y="566" width="66" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="751" y="581" text-anchor="middle" fill="#5a9e7a">Bridge</text>
+    <rect x="792" y="566" width="60" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="822" y="581" text-anchor="middle" fill="#5a9e7a">State</text>
+    <rect x="860" y="566" width="80" height="22" rx="5" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.2)" stroke-width="0.8"/>
+    <text x="900" y="581" text-anchor="middle" fill="#5a9e7a">+13 more</text>
+  </g>
+
+  <!-- Arrow 5→6 -->
+  <line x1="530" y1="610" x2="530" y2="644" stroke="#4a4a62" stroke-width="1" marker-end="url(#aG)"/>
+
+  <!-- ===== LAYER 6: EXTERNAL ===== -->
+  <rect x="170" y="644" width="720" height="46" rx="10" fill="rgba(30,30,48,0.4)" stroke="#2a2a3e" stroke-width="0.8" stroke-dasharray="5 3"/>
+  <text x="530" y="672" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500">External Interfaces</text>
+  <g font-family="Consolas,Monaco,monospace" font-size="9" fill="#4a4a62">
+    <text x="260" y="672" text-anchor="middle">Anthropic API</text>
+    <text x="370" y="672" text-anchor="middle">MCP Servers</text>
+    <text x="480" y="672" text-anchor="middle">LSP Servers</text>
+    <text x="590" y="672" text-anchor="middle">File System</text>
+    <text x="700" y="672" text-anchor="middle">IDE Bridge</text>
+    <text x="810" y="672" text-anchor="middle">Web / OAuth</text>
+  </g>
+
+  <!-- ===== SIDE PANEL LEFT: AGENT COORDINATION ===== -->
+  <rect x="16" y="302" width="184" height="190" rx="10" fill="#101018" stroke="rgba(217,160,106,0.25)" stroke-width="0.8" stroke-dasharray="4 2"/>
+  <text x="108" y="326" text-anchor="middle" fill="#d9a06a" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Agent Coordination</text>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9" fill="#7a7890">
+    <text x="30" y="348">◆ Sync — inline exec</text>
+    <text x="30" y="364">◆ Async — background</text>
+    <text x="30" y="380">◆ Fork — worktree</text>
+    <text x="30" y="396">◆ Teammate — swarm</text>
+    <text x="30" y="412">◆ Remote — CCR cloud</text>
+  </g>
+  <text x="108" y="440" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">coordinator/ · AgentTool/</text>
+  <text x="108" y="456" text-anchor="middle" fill="#3a3a50" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8">Recursive query() isolation</text>
+  <text x="108" y="472" text-anchor="middle" fill="#3a3a50" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8">Cloned context · Filtered tools</text>
+  <path d="M200 400 L220 400" stroke="rgba(217,160,106,0.25)" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#aG)"/>
+
+  <!-- ===== SIDE PANEL RIGHT TOP: RENDERING ===== -->
+  <rect x="860" y="130" width="184" height="232" rx="10" fill="#101018" stroke="rgba(167,139,219,0.25)" stroke-width="0.8" stroke-dasharray="4 2"/>
+  <text x="952" y="154" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Rendering Pipeline</text>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9" fill="#7a7890">
+    <text x="878" y="176">React Component Tree</text>
+    <text x="908" y="192" fill="#4a4a62">↓</text>
+    <text x="878" y="206">Custom Reconciler</text>
+    <text x="908" y="222" fill="#4a4a62">↓</text>
+    <text x="878" y="236">DOM → Yoga Layout</text>
+    <text x="908" y="252" fill="#4a4a62">↓</text>
+    <text x="878" y="266">Screen Buffer</text>
+    <text x="908" y="282" fill="#4a4a62">↓</text>
+    <text x="878" y="296">Frame Diff → Patch[]</text>
+    <text x="908" y="312" fill="#4a4a62">↓</text>
+    <text x="878" y="326">ANSI → stdout</text>
+  </g>
+  <text x="952" y="348" text-anchor="middle" fill="#3a3a50" font-family="Consolas,Monaco,monospace" font-size="8">ink/ · components/</text>
+  <path d="M860 250 L840 250" stroke="rgba(167,139,219,0.25)" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#aG)"/>
+
+  <!-- ===== SIDE PANEL RIGHT BOTTOM: STATE ===== -->
+  <rect x="860" y="382" width="184" height="110" rx="10" fill="#101018" stroke="rgba(212,192,122,0.25)" stroke-width="0.8" stroke-dasharray="4 2"/>
+  <text x="952" y="406" text-anchor="middle" fill="#d4c07a" font-family="Consolas,Monaco,monospace" font-size="11" font-weight="600">Zustand State</text>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9" fill="#7a7890">
+    <text x="878" y="426">◇ Session · Model · Verbose</text>
+    <text x="878" y="442">◇ Remote · Bridge · Tasks</text>
+    <text x="878" y="458">◇ Permissions · Rules</text>
+    <text x="878" y="474">◇ Swarms · Speculation</text>
+  </g>
+  <path d="M860 440 L840 440" stroke="rgba(212,192,122,0.25)" stroke-width="0.8" stroke-dasharray="3 2" marker-end="url(#aG)"/>
+
+  <!-- Layer labels -->
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5" font-weight="600" fill="#2e2e44" letter-spacing="1.5" text-anchor="end">
+    <text x="210" y="86">L0  ENTRY</text>
+    <text x="210" y="166">L1  ORCHESTRATION</text>
+    <text x="272" y="250">L2</text>
+    <text x="210" y="346">L3  QUERY LOOP</text>
+    <text x="210" y="454">L4  DISPATCH</text>
+    <text x="90" y="572">L5  SERVICES</text>
+    <text x="162" y="670">L6  EXTERNAL</text>
+  </g>
+
+  <!-- Bottom credit -->
+  <text x="530" y="720" text-anchor="middle" fill="#2a2a3e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Claude Code TS · ~1,900 files · 512K+ lines · TypeScript + React/Ink + Bun</text>
+</svg>

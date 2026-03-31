@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <linearGradient id="qC" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9ea2"/><stop offset="100%" stop-color="#7ac4c8"/></linearGradient>
+    <linearGradient id="qB" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4a7fb0"/><stop offset="100%" stop-color="#6ba3d6"/></linearGradient>
+    <linearGradient id="qP" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a60b0"/><stop offset="100%" stop-color="#a78bdb"/></linearGradient>
+    <linearGradient id="qW" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8956c"/><stop offset="100%" stop-color="#e8b98a"/></linearGradient>
+    <linearGradient id="qG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9e7a"/><stop offset="100%" stop-color="#7cc9a0"/></linearGradient>
+    <linearGradient id="qR" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b06a6a"/><stop offset="100%" stop-color="#d98a8a"/></linearGradient>
+    <marker id="qa" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#4a4a62" opacity="0.7"/></marker>
+  </defs>
+
+  <rect width="960" height="400" rx="14" fill="#0c0c14"/>
+  <rect x="0.5" y="0.5" width="959" height="399" rx="14" fill="none" stroke="#1e1e30" stroke-width="1"/>
+
+  <text x="480" y="34" text-anchor="middle" fill="#8887a0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">QUERY PIPELINE — 4-STAGE STATE MACHINE</text>
+
+  <!-- Stage 1 -->
+  <rect x="40" y="60" width="190" height="100" rx="10" fill="#101018" stroke="url(#qC)" stroke-width="1.2"/>
+  <rect x="40" y="60" width="190" height="2" rx="1" fill="url(#qC)" opacity="0.8"/>
+  <text x="135" y="86" text-anchor="middle" fill="#7ac4c8" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">Stage 1</text>
+  <text x="135" y="104" text-anchor="middle" fill="#7ac4c8" font-family="Consolas,Monaco,monospace" font-size="11">Setup</text>
+  <text x="135" y="122" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Build QueryConfig</text>
+  <text x="135" y="136" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Init State · Prefetch Memory</text>
+  <text x="135" y="150" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Discover Skills</text>
+
+  <!-- Arrow -->
+  <line x1="230" y1="110" x2="270" y2="110" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#qa)"/>
+
+  <!-- Stage 2 -->
+  <rect x="270" y="60" width="190" height="100" rx="10" fill="#101018" stroke="url(#qB)" stroke-width="1.2"/>
+  <rect x="270" y="60" width="190" height="2" rx="1" fill="url(#qB)" opacity="0.8"/>
+  <text x="365" y="86" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">Stage 2</text>
+  <text x="365" y="104" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="11">API Call</text>
+  <text x="365" y="122" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Normalize Messages</text>
+  <text x="365" y="136" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Apply Token Budgets</text>
+  <text x="365" y="150" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Stream from Claude API</text>
+
+  <!-- Arrow -->
+  <line x1="460" y1="110" x2="500" y2="110" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#qa)"/>
+
+  <!-- Stage 3 -->
+  <rect x="500" y="60" width="190" height="100" rx="10" fill="#101018" stroke="url(#qP)" stroke-width="1.2"/>
+  <rect x="500" y="60" width="190" height="2" rx="1" fill="url(#qP)" opacity="0.8"/>
+  <text x="595" y="86" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">Stage 3</text>
+  <text x="595" y="104" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="11">Tool Execution</text>
+  <text x="595" y="122" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Partition into batches</text>
+  <text x="595" y="136" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Read-only → parallel (max 10)</text>
+  <text x="595" y="150" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Writes → serial</text>
+
+  <!-- Arrow -->
+  <line x1="690" y1="110" x2="730" y2="110" stroke="#4a4a62" stroke-width="1.2" marker-end="url(#qa)"/>
+
+  <!-- Stage 4 -->
+  <rect x="730" y="60" width="190" height="100" rx="10" fill="#101018" stroke="url(#qW)" stroke-width="1.2"/>
+  <rect x="730" y="60" width="190" height="2" rx="1" fill="url(#qW)" opacity="0.8"/>
+  <text x="825" y="86" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="13" font-weight="700">Stage 4</text>
+  <text x="825" y="104" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="11">Transition</text>
+  <text x="825" y="122" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Continue → loop back</text>
+  <text x="825" y="136" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Terminal → return result</text>
+  <text x="825" y="150" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Auto-compact if needed</text>
+
+  <!-- Loop-back arrow from Stage 4 to Stage 2 -->
+  <path d="M825 160 L825 185 Q825 195 815 195 L375 195 Q365 195 365 185 L365 165" stroke="#7ac4c8" stroke-width="1" fill="none" stroke-dasharray="4 3" opacity="0.4" marker-end="url(#qa)"/>
+  <text x="590" y="208" text-anchor="middle" fill="#5a9ea2" font-family="Consolas,Monaco,monospace" font-size="9" opacity="0.5">Continue: tool_use | compact_retry | token_budget</text>
+
+  <!-- Continue Reasons -->
+  <rect x="40" y="240" width="430" height="130" rx="10" fill="#101018" stroke="rgba(124,201,160,0.3)" stroke-width="0.8"/>
+  <text x="60" y="266" fill="#7cc9a0" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">Continue Reasons</text>
+  <g font-family="Consolas,Monaco,monospace" font-size="10" fill="#5a9e7a">
+    <rect x="56" y="278" width="80" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="96" y="292" text-anchor="middle">tool_use</text>
+    <rect x="144" y="278" width="160" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="224" y="292" text-anchor="middle">reactive_compact_retry</text>
+    <rect x="312" y="278" width="146" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="385" y="292" text-anchor="middle">max_output_recovery</text>
+    <rect x="56" y="306" width="158" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="135" y="320" text-anchor="middle">token_budget_continue</text>
+    <rect x="222" y="306" width="120" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="282" y="320" text-anchor="middle">queued_command</text>
+    <rect x="350" y="306" width="108" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.15)" stroke-width="0.6"/>
+    <text x="404" y="320" text-anchor="middle">collapse_drain</text>
+  </g>
+
+  <!-- Terminal Conditions -->
+  <rect x="490" y="240" width="430" height="130" rx="10" fill="#101018" stroke="rgba(217,138,138,0.3)" stroke-width="0.8"/>
+  <text x="510" y="266" fill="#d98a8a" font-family="Consolas,Monaco,monospace" font-size="12" font-weight="700">Terminal Conditions</text>
+  <g font-family="Consolas,Monaco,monospace" font-size="10" fill="#b06a6a">
+    <rect x="506" y="278" width="84" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="548" y="292" text-anchor="middle">completed</text>
+    <rect x="598" y="278" width="108" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="652" y="292" text-anchor="middle">blocking_limit</text>
+    <rect x="714" y="278" width="98" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="763" y="292" text-anchor="middle">model_error</text>
+    <rect x="820" y="278" width="86" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="863" y="292" text-anchor="middle">max_turns</text>
+    <rect x="506" y="306" width="118" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="565" y="320" text-anchor="middle">prompt_too_long</text>
+    <rect x="632" y="306" width="130" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="697" y="320" text-anchor="middle">aborted_streaming</text>
+    <rect x="770" y="306" width="136" height="20" rx="4" fill="rgba(217,138,138,0.06)" stroke="rgba(217,138,138,0.15)" stroke-width="0.6"/>
+    <text x="838" y="320" text-anchor="middle">stop_hook_prevent</text>
+  </g>
+</svg>

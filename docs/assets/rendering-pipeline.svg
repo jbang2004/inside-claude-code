@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" fill="none">
+  <defs>
+    <linearGradient id="rP" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7a60b0"/><stop offset="100%" stop-color="#a78bdb"/></linearGradient>
+    <linearGradient id="rB" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4a7fb0"/><stop offset="100%" stop-color="#6ba3d6"/></linearGradient>
+    <linearGradient id="rC" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9ea2"/><stop offset="100%" stop-color="#7ac4c8"/></linearGradient>
+    <linearGradient id="rG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#5a9e7a"/><stop offset="100%" stop-color="#7cc9a0"/></linearGradient>
+    <linearGradient id="rY" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b0a060"/><stop offset="100%" stop-color="#d4c07a"/></linearGradient>
+    <linearGradient id="rW" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8956c"/><stop offset="100%" stop-color="#e8b98a"/></linearGradient>
+    <marker id="ra" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6" markerHeight="4.5" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#4a4a62" opacity="0.6"/></marker>
+  </defs>
+
+  <rect width="960" height="200" rx="14" fill="#0c0c14"/>
+  <rect x="0.5" y="0.5" width="959" height="199" rx="14" fill="none" stroke="#1e1e30" stroke-width="1"/>
+
+  <text x="480" y="32" text-anchor="middle" fill="#8887a0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">TERMINAL UI RENDERING PIPELINE</text>
+
+  <!-- Stage 1 -->
+  <rect x="22" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rP)" stroke-width="1"/>
+  <rect x="22" y="52" width="120" height="1.5" rx="1" fill="url(#rP)" opacity="0.7"/>
+  <text x="82" y="76" text-anchor="middle" fill="#a78bdb" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">React Tree</text>
+  <text x="82" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">Component render</text>
+  <line x1="142" y1="80" x2="168" y2="80" stroke="#4a4a62" stroke-width="0.8" marker-end="url(#ra)"/>
+
+  <!-- Stage 2 -->
+  <rect x="168" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rB)" stroke-width="1"/>
+  <rect x="168" y="52" width="120" height="1.5" rx="1" fill="url(#rB)" opacity="0.7"/>
+  <text x="228" y="76" text-anchor="middle" fill="#6ba3d6" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">Reconciler</text>
+  <text x="228" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">DOMElement tree</text>
+  <line x1="288" y1="80" x2="314" y2="80" stroke="#4a4a62" stroke-width="0.8" marker-end="url(#ra)"/>
+
+  <!-- Stage 3 -->
+  <rect x="314" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rC)" stroke-width="1"/>
+  <rect x="314" y="52" width="120" height="1.5" rx="1" fill="url(#rC)" opacity="0.7"/>
+  <text x="374" y="76" text-anchor="middle" fill="#7ac4c8" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">Yoga Layout</text>
+  <text x="374" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">WASM flex engine</text>
+  <line x1="434" y1="80" x2="460" y2="80" stroke="#4a4a62" stroke-width="0.8" marker-end="url(#ra)"/>
+
+  <!-- Stage 4 -->
+  <rect x="460" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rG)" stroke-width="1"/>
+  <rect x="460" y="52" width="120" height="1.5" rx="1" fill="url(#rG)" opacity="0.7"/>
+  <text x="520" y="76" text-anchor="middle" fill="#7cc9a0" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">Screen Buf</text>
+  <text x="520" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">Char grid + styles</text>
+  <line x1="580" y1="80" x2="606" y2="80" stroke="#4a4a62" stroke-width="0.8" marker-end="url(#ra)"/>
+
+  <!-- Stage 5 -->
+  <rect x="606" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rY)" stroke-width="1"/>
+  <rect x="606" y="52" width="120" height="1.5" rx="1" fill="url(#rY)" opacity="0.7"/>
+  <text x="666" y="76" text-anchor="middle" fill="#d4c07a" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">Frame Diff</text>
+  <text x="666" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">Patch[] output</text>
+  <line x1="726" y1="80" x2="752" y2="80" stroke="#4a4a62" stroke-width="0.8" marker-end="url(#ra)"/>
+
+  <!-- Stage 6 -->
+  <rect x="752" y="52" width="120" height="56" rx="8" fill="#101018" stroke="url(#rW)" stroke-width="1"/>
+  <rect x="752" y="52" width="120" height="1.5" rx="1" fill="url(#rW)" opacity="0.7"/>
+  <text x="812" y="76" text-anchor="middle" fill="#e8b98a" font-family="Consolas,Monaco,monospace" font-size="10" font-weight="600">ANSI Out</text>
+  <text x="812" y="94" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="8.5">→ stdout</text>
+
+  <!-- Performance optimizations -->
+  <g font-family="Consolas,Monaco,monospace" font-size="9">
+    <text x="480" y="138" text-anchor="middle" fill="#5a5972" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600">Performance Optimizations</text>
+    <rect x="80" y="152" width="104" height="20" rx="4" fill="rgba(167,139,219,0.06)" stroke="rgba(167,139,219,0.12)" stroke-width="0.6"/>
+    <text x="132" y="166" text-anchor="middle" fill="#7a60b0">Node Cache</text>
+    <rect x="194" y="152" width="104" height="20" rx="4" fill="rgba(107,163,214,0.06)" stroke="rgba(107,163,214,0.12)" stroke-width="0.6"/>
+    <text x="246" y="166" text-anchor="middle" fill="#4a7fb0">Dirty Mark</text>
+    <rect x="308" y="152" width="120" height="20" rx="4" fill="rgba(122,196,200,0.06)" stroke="rgba(122,196,200,0.12)" stroke-width="0.6"/>
+    <text x="368" y="166" text-anchor="middle" fill="#5a9ea2">Viewport Cull</text>
+    <rect x="438" y="152" width="104" height="20" rx="4" fill="rgba(124,201,160,0.06)" stroke="rgba(124,201,160,0.12)" stroke-width="0.6"/>
+    <text x="490" y="166" text-anchor="middle" fill="#5a9e7a">Memory Pool</text>
+    <rect x="552" y="152" width="110" height="20" rx="4" fill="rgba(212,192,122,0.06)" stroke="rgba(212,192,122,0.12)" stroke-width="0.6"/>
+    <text x="607" y="166" text-anchor="middle" fill="#b0a060">Screen Diff</text>
+    <rect x="672" y="152" width="114" height="20" rx="4" fill="rgba(200,149,108,0.06)" stroke="rgba(200,149,108,0.12)" stroke-width="0.6"/>
+    <text x="729" y="166" text-anchor="middle" fill="#a07850">16ms Throttle</text>
+  </g>
+</svg>
