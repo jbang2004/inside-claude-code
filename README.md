@@ -1,15 +1,17 @@
 <div align="center">
 
+<sup>**[English](README.md)** · [中文](README.zh-CN.md)</sup>
+
 # Claude Code — Leaked Source
 
-**Anthropic Claude Code CLI 完整 TypeScript 源码 · 架构深度解析**
+**The complete TypeScript source of Anthropic's Claude Code CLI · Architecture Deep Dive**
 
 <br>
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-512K%2B_lines-3178C6?style=flat-square&logo=typescript&logoColor=white)](#tech-stack)
-[![Bun](https://img.shields.io/badge/Runtime-Bun-f472b6?style=flat-square&logo=bun&logoColor=white)](#tech-stack)
-[![React + Ink](https://img.shields.io/badge/UI-React_19_%2B_Ink-61DAFB?style=flat-square&logo=react&logoColor=black)](#tech-stack)
-[![Files](https://img.shields.io/badge/~1,900_files-source_only-555?style=flat-square)](#directory-structure)
+[![TypeScript](https://img.shields.io/badge/TypeScript-512K%2B_lines-3178C6?style=flat-square&logo=typescript&logoColor=white)](#-tech-stack)
+[![Bun](https://img.shields.io/badge/Runtime-Bun-f472b6?style=flat-square&logo=bun&logoColor=white)](#-tech-stack)
+[![React + Ink](https://img.shields.io/badge/UI-React_19_%2B_Ink-61DAFB?style=flat-square&logo=react&logoColor=black)](#-tech-stack)
+[![Files](https://img.shields.io/badge/~1,900_files-source_only-555?style=flat-square)](#-directory-structure)
 [![Tools](https://img.shields.io/badge/44%2B-Agent_Tools-e8b98a?style=flat-square)](#-tool-system)
 [![Commands](https://img.shields.io/badge/85%2B-Slash_Commands-a78bdb?style=flat-square)](#-command-system)
 [![Services](https://img.shields.io/badge/23-Subsystems-7cc9a0?style=flat-square)](#-service-layer)
